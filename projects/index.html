@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Case Studies | Your Name</title>
+  <meta name="description" content="Explore web development and SEO case studies by [Your Name] — detailing the challenge, execution, and measurable results." />
+  <link rel="canonical" href="https://panukulrmt.github.io/projects/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://panukulrmt.github.io/projects/" />
+  <meta property="og:title" content="Projects &amp; Case Studies | Your Name" />
+  <meta property="og:description" content="Selected projects and case studies with measurable outcomes." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Projects & Case Studies",
+    "url": "https://panukulrmt.github.io/projects/",
+    "author": {
+      "@type": "Person",
+      "name": "Your Name",
+      "url": "https://panukulrmt.github.io/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f7f8fa;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f4c81;
+      --accent-hover: #0a365c;
+      --max-w: 1080px;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+    .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+    .nav-links a.active, .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 6px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none !important;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .page-hero { padding: 64px 0 40px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 0.85rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 10px;
+    }
+    .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.2; margin-bottom: 14px; }
+    .page-hero p { font-size: 1.08rem; color: var(--muted); max-width: 680px; }
+
+    section { padding: 56px 0; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .card {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 26px;
+      display: flex; flex-direction: column;
+    }
+    .case-meta {
+      font-size: 0.82rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--accent); margin-bottom: 8px;
+    }
+    .card h2 { font-size: 1.25rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+    .case-result {
+      margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border);
+      font-size: 0.92rem; font-weight: 600; color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 40px 0 24px;
+      font-size: 0.9rem; color: var(--muted);
+    }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .nav-links .hide-mobile { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">Your Name</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="hide-mobile"><a href="/about/">About</a></li>
+          <li class="hide-mobile"><a href="/projects/" class="active">Projects</a></li>
+          <li class="hide-mobile"><a href="/blog/">Blog</a></li>
+          <li><a href="/#contact" class="btn btn-primary" style="padding: 8px 16px; color: #fff;">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Portfolio</span>
+        <h1>Projects &amp; Case Studies</h1>
+        <p>Selected work broken down by the starting problem, the technical execution, and the measurable result.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid-2">
+        <article class="card">
+          <span class="case-meta">Technical SEO &bull; Web Performance</span>
+          <h2>[Project Name 1]</h2>
+          <p><strong>Situation:</strong> Slow load times and unindexed pages prevented organic discovery.</p>
+          <p><strong>What I did:</strong> Rebuilt page metadata, added XML sitemap and schema markup, and optimized CSS/assets.</p>
+          <div class="case-result">Outcome: +[XX]% organic impressions &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">View Source →</a></div>
+        </article>
+
+        <article class="card">
+          <span class="case-meta">Web Development &bull; Responsive UI</span>
+          <h2>[Project Name 2]</h2>
+          <p><strong>Situation:</strong> Needed a clean, mobile-first site with clear conversion paths.</p>
+          <p><strong>What I did:</strong> Built with semantic HTML/CSS, structured headings, and fast static hosting.</p>
+          <div class="case-result">Outcome: [XX]+ PageSpeed score &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">View Source →</a></div>
+        </article>
+
+        <article class="card">
+          <span class="case-meta">On-Page SEO &bull; Content Architecture</span>
+          <h2>[Project Name 3]</h2>
+          <p><strong>Situation:</strong> Single-page site lacked topical depth to rank for multiple service keywords.</p>
+          <p><strong>What I did:</strong> Created dedicated subpages, internal links, and FAQ schema matching user intent.</p>
+          <div class="case-result">Outcome: Indexed across [X]+ target queries</div>
+        </article>
+
+        <article class="card">
+          <span class="case-meta">Open Source &bull; GitHub</span>
+          <h2>[Project Name 4]</h2>
+          <p><strong>Situation:</strong> Reusable starter template or tool built for personal and community use.</p>
+          <p><strong>What I did:</strong> Documented setup steps and published cleanly on GitHub.</p>
+          <div class="case-result">Outcome: Live on GitHub &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">Explore Repo →</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Your Name. All rights reserved.</span>
+      <span><a href="/">Home</a> &bull; <a href="/about/">About</a> &bull; <a href="/blog/">Blog</a> &bull; <a href="/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

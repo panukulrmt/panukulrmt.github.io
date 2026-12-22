@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Guides | Your Name</title>
+  <meta name="description" content="Practical articles, checklists, and guides on [Your Specialty], SEO, and web performance by [Your Name]." />
+  <link rel="canonical" href="https://panukulrmt.github.io/blog/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://panukulrmt.github.io/blog/" />
+  <meta property="og:title" content="Blog &amp; Guides | Your Name" />
+  <meta property="og:description" content="Practical notes, tutorials, and checklists on [Your Specialty]." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Your Name Blog",
+    "url": "https://panukulrmt.github.io/blog/",
+    "author": {
+      "@type": "Person",
+      "name": "Your Name",
+      "url": "https://panukulrmt.github.io/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f7f8fa;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f4c81;
+      --accent-hover: #0a365c;
+      --max-w: 1080px;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+    .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+    .nav-links a.active, .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 6px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none !important;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .page-hero { padding: 64px 0 40px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 0.85rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 10px;
+    }
+    .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.2; margin-bottom: 14px; }
+    .page-hero p { font-size: 1.08rem; color: var(--muted); max-width: 680px; }
+
+    section { padding: 56px 0; }
+    .post-list { max-width: 780px; display: flex; flex-direction: column; gap: 20px; }
+    .post-card {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px;
+    }
+    .post-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+    .post-card h2 { font-size: 1.25rem; margin-bottom: 8px; }
+    .post-card h2 a { color: var(--text); }
+    .post-card h2 a:hover { color: var(--accent); }
+    .post-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+    .read-more { font-weight: 600; font-size: 0.92rem; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 40px 0 24px;
+      font-size: 0.9rem; color: var(--muted);
+    }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .nav-links .hide-mobile { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">Your Name</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="hide-mobile"><a href="/about/">About</a></li>
+          <li class="hide-mobile"><a href="/projects/">Projects</a></li>
+          <li class="hide-mobile"><a href="/blog/" class="active">Blog</a></li>
+          <li><a href="/#contact" class="btn btn-primary" style="padding: 8px 16px; color: #fff;">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Resources</span>
+        <h1>Blog &amp; Practical Guides</h1>
+        <p>Notes, checklists, and step-by-step articles built around real projects and questions.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container post-list">
+        <article class="post-card">
+          <div class="post-meta">December 2026 &bull; Technical SEO</div>
+          <h2><a href="#">How to Set Up Technical SEO on a GitHub Pages Site</a></h2>
+          <p>A practical checklist covering sitemap.xml, robots.txt, canonical tags, Open Graph metadata, and Google Search Console verification.</p>
+          <a href="#" class="read-more">Read article →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">Coming Soon &bull; Web Performance</div>
+          <h2><a href="#">Writing Clean, Fast HTML &amp; CSS Without Heavy Frameworks</a></h2>
+          <p>Why semantic markup and lightweight styles improve both Core Web Vitals and long-term maintainability.</p>
+          <a href="#" class="read-more">Coming soon</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">Coming Soon &bull; Checklists</div>
+          <h2><a href="#">On-Page SEO Checklist Before Launching Any New Page</a></h2>
+          <p>Title tags, meta descriptions, heading hierarchy, internal links, and structured data checks you can run in 10 minutes.</p>
+          <a href="#" class="read-more">Coming soon</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Your Name. All rights reserved.</span>
+      <span><a href="/">Home</a> &bull; <a href="/about/">About</a> &bull; <a href="/projects/">Projects</a> &bull; <a href="/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
