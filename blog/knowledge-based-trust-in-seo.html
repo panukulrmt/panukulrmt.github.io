@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What is Knowledge based Trust in SEO? | Anukul</title>
+  <meta name="description" content="Learn what Knowledge-Based Trust (KBT) is in SEO, how it differs from PageRank, how Google extracts and verifies fact triples, and how to optimize for factual accuracy and AI citations." />
+  <link rel="canonical" href="https://panukulrmt.github.io/blog/knowledge-based-trust-in-seo.html" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://panukulrmt.github.io/blog/knowledge-based-trust-in-seo.html" />
+  <meta property="og:title" content="What is Knowledge based Trust in SEO?" />
+  <meta property="og:description" content="Learn what Knowledge-Based Trust (KBT) is in SEO, how it differs from PageRank, how Google extracts and verifies fact triples, and how to optimize for factual accuracy and AI citations." />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="article:author" content="Anukul" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What is Knowledge based Trust in SEO?",
+    "description": "Learn what Knowledge-Based Trust (KBT) is in SEO, how it differs from PageRank, how Google extracts and verifies fact triples, and how to optimize for factual accuracy and AI citations.",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://panukulrmt.github.io/blog/knowledge-based-trust-in-seo.html"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Anukul",
+      "url": "https://panukulrmt.github.io/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Anukul",
+      "url": "https://panukulrmt.github.io/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f7f8fa;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f4c81;
+      --accent-hover: #0a365c;
+      --max-w: 1080px;
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .brand:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      text-decoration: none !important;
+    }
+
+    /* Article Hero */
+    .article-hero {
+      padding: 56px 0 36px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .article-hero h1 {
+      font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      max-width: 780px;
+      margin-bottom: 16px;
+    }
+
+    .article-meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Article Body */
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 44px 24px 72px;
+    }
+
+    .article-wrap p {
+      font-size: 1.05rem;
+      line-height: 1.78;
+      margin-bottom: 18px;
+      color: #1f2937;
+    }
+
+    .article-wrap h2 {
+      font-size: 1.5rem;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      margin: 44px 0 14px;
+      color: var(--text);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-wrap h3 {
+      font-size: 1.2rem;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin: 28px 0 10px;
+      color: var(--text);
+    }
+
+    .article-wrap h4 {
+      font-size: 1.05rem;
+      line-height: 1.4;
+      margin: 20px 0 8px;
+      color: var(--accent);
+    }
+
+    .article-wrap ul,
+    .article-wrap ol {
+      margin: 0 0 22px 24px;
+      color: #1f2937;
+    }
+
+    .article-wrap li {
+      font-size: 1.02rem;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .callout {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin: 26px 0;
+    }
+
+    .callout p {
+      margin-bottom: 0;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 24px 0 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--bg-alt);
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      width: 100%;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links .hide-mobile {
+        display: none;
+      }
+
+      .article-hero {
+        padding: 40px 0 28px;
+      }
+
+      .article-wrap {
+        padding: 32px 20px 56px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">Anukul</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/about/" class="hide-mobile">About</a>
+        <a href="/projects/" class="hide-mobile">Projects</a>
+        <a href="/blog/" class="active">Blog</a>
+        <a href="/#contact" class="btn-primary">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="article-hero">
+      <div class="container">
+        <span class="eyebrow">Semantic SEO • December 2026</span>
+        <h1>What is Knowledge based Trust in SEO?</h1>
+        <p class="article-meta">By Anukul · December 25, 2026 · 6 min read</p>
+      </div>
+    </section>
+
+    <article class="article-wrap">
+      <p>
+        Knowledge-Based Trust (KBT) in SEO is a <strong>computational credibility model</strong> developed by Google Research that scores web sources on factual accuracy instead of backlink volume. Introduced by Xin Luna Dong, Evgeniy Gabrilovich, and colleagues in a 2015 VLDB paper (arXiv:1502.03519), KBT measures whether the statements on a page match verified facts, as documented on <a href="https://www.knowledgebasedtrust.com/" target="_blank" rel="noopener noreferrer">Knowledge-Based Trust</a>.
+      </p>
+
+      <h2>What is KBT?</h2>
+      <p>
+        KBT is a scoring model from Google Research (Dong et al., 2015) that evaluates web source credibility through <strong>factual correctness rather than link volume</strong>. Sources earn higher KBT scores by publishing claims that align consistently with trusted knowledge bases, and lose credit when claims contradict established facts.
+      </p>
+
+      <h3>How does KBT shift authority?</h3>
+      <p>
+        KBT shifts web authority from <strong>external popularity to internal empirical truth</strong>. Traditional SEO relies on link counts, social shares, and domain reputation. KBT evaluates the accuracy inside the document itself, putting factual reliability at the center of source quality.
+      </p>
+
+      <h3>What is KBT's core question?</h3>
+      <p>
+        KBT's core question asks: <strong>"Are the facts here correct?"</strong> This question inverts PageRank's classic question of "Who links here?" by turning evaluation away from inbound endorsements and toward verifiable statements.
+      </p>
+
+      <h2>How does KBT differ from PageRank?</h2>
+      <p>
+        KBT differs from PageRank in <strong>what each algorithm measures to judge quality</strong>. PageRank infers quality from who trusts a source online. KBT tests whether the claims published by a source are true.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>PageRank</th>
+              <th>Knowledge-Based Trust (KBT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Core question</td>
+              <td>Who links here?</td>
+              <td>Are the facts here correct?</td>
+            </tr>
+            <tr>
+              <td>Signal type</td>
+              <td>Exogenous (external links)</td>
+              <td>Endogenous (on-page facts)</td>
+            </tr>
+            <tr>
+              <td>Quality proxy</td>
+              <td>Link volume and authority</td>
+              <td>Verified factual accuracy</td>
+            </tr>
+            <tr>
+              <td>Output range</td>
+              <td>Relative link authority score</td>
+              <td>Trust score between 0 and 1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>How do they score quality?</h3>
+      <p>
+        PageRank and KBT score quality using <strong>2 fundamentally different inputs</strong>: inbound link graphs versus verified statements.
+      </p>
+
+      <h4>How does PageRank score sites?</h4>
+      <p>
+        PageRank scores sites by using <strong>link popularity and weighted backlink counts</strong> as a proxy for quality. Pages that receive links from authoritative domains gain higher PageRank scores.
+      </p>
+
+      <h4>How does KBT score sites?</h4>
+      <p>
+        KBT scores sites by evaluating the <strong>factual correctness of text statements directly</strong>. The model compares extracted claims on a page against a trusted knowledge repository.
+      </p>
+
+      <h3>What are the signal types?</h3>
+      <p>
+        Search evaluation relies on <strong>2 signal categories</strong>: exogenous signals and endogenous signals.
+      </p>
+
+      <h4>What are Exogenous Signals?</h4>
+      <p>
+        Exogenous signals are <strong>external metrics outside the page itself</strong>, including backlinks, third-party citations, and domain-authority scores. PageRank depends strictly on exogenous signals because the score reflects what other websites say about a source.
+      </p>
+
+      <h4>What are Endogenous Signals?</h4>
+      <p>
+        Endogenous signals are <strong>internal metrics calculated strictly from the content inside the source itself</strong>, independent of external links. KBT functions as an endogenous signal because factual accuracy exists within the page's own text.
+      </p>
+
+      <h3>Why isn't popularity enough?</h3>
+      <p>
+        Popularity fails as a standalone signal because <strong>popularity without accuracy yields no credit under KBT principles</strong>. A widely linked website that contradicts established facts—such as wrong historical dates, fabricated statistics, or flawed scientific claims—suffers a lower trust score.
+      </p>
+
+      <h2>How does the KBT algorithm work?</h2>
+      <p>
+        The KBT algorithm introduced by Dong et al. (2015) executes a <strong>3-step pipeline</strong> at web scale: fact extraction, Knowledge Vault cross-checking, and score aggregation.
+      </p>
+
+      <h3>How does it extract fact triples?</h3>
+      <p>
+        Information-extraction pipelines extract fact triples by scanning web text for structured <strong>subject–predicate–object triples</strong>. Each triple isolates one verifiable claim in a machine-readable format. Common examples include:
+      </p>
+
+      <ul>
+        <li><strong>Historical facts:</strong> "Albert Einstein — born in — Ulm."</li>
+        <li><strong>Geographic facts:</strong> "Mount Everest — located in — Nepal."</li>
+        <li><strong>Technical facts:</strong> "HTTP — uses default port — 80."</li>
+      </ul>
+
+      <h3>How does it check the Knowledge Vault?</h3>
+      <p>
+        KBT checks extracted triples against Google's <strong>Knowledge Vault repository</strong>, a large-scale automated knowledge base. Each extracted triple receives 1 of 3 labels based on that comparison:
+      </p>
+
+      <ul>
+        <li><strong>Correct:</strong> The extracted statement matches an established fact inside the knowledge base.</li>
+        <li><strong>Incorrect:</strong> The extracted statement contradicts an established fact inside the knowledge base.</li>
+        <li><strong>Uncertain:</strong> The knowledge base lacks sufficient evidence to confirm or reject the statement.</li>
+      </ul>
+
+      <h3>How is the trust score calculated?</h3>
+      <p>
+        The KBT algorithm calculates a source's trust score from the <strong>proportion of correct claims to incorrect claims</strong> across all extracted facts. The resulting aggregate KBT score falls on a numeric scale between <strong>0 and 1</strong>, where scores closer to 1 indicate consistent factual accuracy.
+      </p>
+
+      <h2>How does KBT connect to search and AI?</h2>
+      <p>
+        KBT connects to modern search and AI visibility because <strong>factual accuracy anchors both Google quality frameworks and generative answer selection</strong>.
+      </p>
+
+      <h3>How does it support E-E-A-T?</h3>
+      <p>
+        KBT research provides the <strong>theoretical foundation for Google's E-E-A-T guidelines</strong> (Experience, Expertise, Authoritativeness, and Trustworthiness). Trust carries the highest weight in E-E-A-T, and KBT explains why verifiable correctness sits at the core of trustworthy pages.
+      </p>
+
+      <h3>Which patents use KBT signals?</h3>
+      <p>
+        Google holds patents that build on KBT research to refine modern ranking systems. While the exact production implementation inside Google Search remains proprietary, factual accuracy is broadly recognized as a core quality signal across modern search algorithms, as noted on <a href="https://www.knowledgebasedtrust.com/" target="_blank" rel="noopener noreferrer">knowledgebasedtrust.com</a>.
+      </p>
+
+      <h3>Why does it matter for AI citations?</h3>
+      <p>
+        KBT matters for AI citations because <strong>AI answer engines and large language models prioritize verifiable, accurate statements</strong> when selecting sources for generated responses. Pages with clear, consensus-aligned facts lower hallucination risk and earn higher visibility in AI-generated answers.
+      </p>
+
+      <h2>How do you optimize for KBT?</h2>
+      <p>
+        To optimize a website for KBT, apply <strong>3 practical publishing habits</strong> that prioritize verifiable facts over link chasing:
+      </p>
+
+      <ol>
+        <li><strong>Format</strong> entity facts as clean, unambiguous statements that extraction pipelines parse reliably.</li>
+        <li><strong>Audit</strong> existing pages to remove contradictions, outdated figures, and unsupported claims.</li>
+        <li><strong>Cite</strong> primary sources and established consensus to build durable visibility across search and AI answers.</li>
+      </ol>
+
+      <h3>How should you format fact triples?</h3>
+      <p>
+        Format fact triples as <strong>explicit subject–predicate–object sentences</strong> without vague pronouns, filler adjectives, or nested caveats. For example, write "Google Research published the KBT paper in 2015" instead of "They released it a while back." Clear nouns, exact predicates, and numeric values reduce parsing errors for both search engines and language models.
+      </p>
+
+      <h3>How do you audit contradictions?</h3>
+      <p>
+        Audit contradictions by reviewing published pages against <strong>primary research, official documentation, and established consensus</strong>. Check 3 high-risk areas during every review:
+      </p>
+
+      <ul>
+        <li><strong>Dates and metrics:</strong> Outdated statistics, mismatched publish years, and inconsistent percentages across pages.</li>
+        <li><strong>Entity definitions:</strong> Conflicting job titles, product specifications, or author credentials inside the same website.</li>
+        <li><strong>Unverified claims:</strong> Speculative predictions presented as settled facts without primary citations.</li>
+      </ul>
+
+      <h3>How does it future-proof visibility?</h3>
+      <p>
+        KBT future-proofs visibility by shifting SEO investment from <strong>volatile link-building tactics to durable factual precision</strong>. Search algorithms and AI citation pipelines evolve rapidly, yet verified, accurate statements remain reliable across both classic organic rankings and generative search experiences.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Source &amp; Reference:</strong> This guide references the educational Knowledge-Based Trust documentation at <a href="https://www.knowledgebasedtrust.com/" target="_blank" rel="noopener noreferrer">knowledgebasedtrust.com</a> (maintained by Johannes Faupel) and the foundational Google Research paper by Xin Luna Dong, Evgeniy Gabrilovich, et al. (2015), <em>Proceedings of the VLDB Endowment</em>, Vol. 8 (arXiv:1502.03519).
+        </p>
+      </div>
+
+      <a href="/blog/" class="back-link">&larr; Back to all blog posts</a>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Anukul. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
