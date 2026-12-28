@@ -227,14 +227,36 @@
       color: var(--text);
     }
 
-    .back-link {
-      display: inline-block;
+    .article-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
       margin-top: 28px;
       padding-top: 24px;
       border-top: 1px solid var(--border);
-      width: 100%;
+    }
+
+    .back-link {
       font-weight: 600;
       font-size: 0.95rem;
+    }
+
+    .next-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .next-btn:hover {
+      background: var(--accent-hover);
+      text-decoration: none !important;
     }
 
     /* Footer */
@@ -305,7 +327,7 @@
 
     <article class="article-wrap">
       <p>
-        Helpful content wins in modern query processing because search engines evaluate <strong>meaning, intent, and factual accuracy</strong> instead of keyword counts. Helpful content follows Google's guide on <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer">creating helpful, reliable, people-first content</a>. Modern query processing relies on multi-stage analysis, covered across 49 topics inside the Query Parsing and Processing section of <a href="https://semanticsx.pk/semantic-seo/encyclopedia" target="_blank" rel="noopener noreferrer">Semantic SEO</a>.
+        Helpful content wins in modern query processing because search engines evaluate <strong>meaning, intent, and factual accuracy</strong> instead of keyword counts. Helpful content follows Google's guide on <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer">creating helpful, reliable, people-first content</a>. Modern query processing relies on multi-stage analysis, covered across 49 topics inside the Query Parsing and Processing section of the <a href="https://semanticsx.pk/semantic-seo/encyclopedia" target="_blank" rel="noopener noreferrer">Semantic SEO Encyclopedia</a>.
       </p>
 
       <p>
@@ -395,7 +417,10 @@
         Modern query processing rewards writers who communicate with <strong>clarity, precision, and genuine expertise</strong>. As search engines refine how query parsing maps language to user intent, producing accurate and people-first content delivers stronger results than chasing keyword formulas.
       </p>
 
-      <a href="/blog/" class="back-link">&larr; Back to all blog posts</a>
+      <nav class="article-nav" aria-label="Post navigation">
+        <a href="/blog/" class="back-link">&larr; Back to all blog posts</a>
+        <a href="/blog/knowledge-based-trust-in-seo.html" class="next-btn">Next: What is Knowledge based Trust in SEO? &rarr;</a>
+      </nav>
     </article>
   </main>
 
