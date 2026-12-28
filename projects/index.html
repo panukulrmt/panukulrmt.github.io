@@ -34,7 +34,16 @@
     }
   }
   </script>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://panukulrmt.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://panukulrmt.github.io/projects/" }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #ffffff;
@@ -249,6 +258,18 @@
       .nav-links .hide-mobile { display: none; }
       .page-hero { padding: 44px 0 30px; }
     }
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--accent); }
   </style>
 </head>
 <body>
@@ -267,6 +288,11 @@
   <main>
     <section class="page-hero">
       <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Projects</span>
+        </nav>
         <span class="eyebrow">Portfolio &amp; Open Source</span>
         <h1>Personal Projects &amp; Experiments</h1>
         <p>Selected software engineering builds, browser extensions, Android tools, and Python AI archives from my personal GitHub (<a href="https://github.com/Soy-tama" target="_blank" rel="noopener noreferrer">github.com/Soy-tama</a>).</p>
