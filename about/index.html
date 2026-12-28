@@ -40,7 +40,16 @@
     }
   }
   </script>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://panukulrmt.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://panukulrmt.github.io/about/" }
+    ]
+  }
+</script>
   <style>
     :root {
       --bg: #ffffff;
@@ -223,6 +232,18 @@
       .nav-links .hide-mobile { display: none; }
       .page-hero { padding: 44px 0 30px; }
     }
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .breadcrumb a { color: var(--muted); }
+    .breadcrumb a:hover { color: var(--accent); }
   </style>
 </head>
 <body>
@@ -241,6 +262,11 @@
   <main>
     <section class="page-hero">
       <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">About</span>
+        </nav>
         <span class="eyebrow">About</span>
         <h1>Anukul — Engineering &amp; SEO in Nepal</h1>
         <p>Combining hands-on software engineering with semantic SEO and technical search fundamentals.</p>
