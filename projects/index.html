@@ -3,26 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects &amp; Case Studies | Anukul</title>
-  <meta name="description" content="Explore web development and SEO case studies by Anukul — detailing the challenge, execution, and measurable results." />
+  <title>Projects | Anukul — Software Engineering &amp; SEO</title>
+  <meta name="description" content="Explore personal software engineering, browser extension, Android, and Python AI projects built by Anukul (Soy-tama) across HTML, JavaScript, Kotlin, and Python." />
   <link rel="canonical" href="https://panukulrmt.github.io/projects/" />
   <meta name="robots" content="index, follow" />
 
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://panukulrmt.github.io/projects/" />
-  <meta property="og:title" content="Projects &amp; Case Studies | Anukul" />
-  <meta property="og:description" content="Selected projects and case studies with measurable outcomes." />
+  <meta property="og:title" content="Projects | Anukul" />
+  <meta property="og:description" content="Personal projects by Anukul (Soy-tama): browser extensions, search tools, Android apps, custom ROM fixes, and Python AI archives." />
 
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Projects & Case Studies",
+    "name": "Projects by Anukul",
     "url": "https://panukulrmt.github.io/projects/",
+    "description": "Personal software engineering, browser extension, Android, and Python AI projects built by Anukul (Soy-tama).",
     "author": {
       "@type": "Person",
       "name": "Anukul",
-      "url": "https://panukulrmt.github.io/"
+      "url": "https://panukulrmt.github.io/",
+      "sameAs": [
+        "https://github.com/panukulrmt",
+        "https://github.com/Soy-tama"
+      ]
     }
   }
   </script>
@@ -39,85 +46,219 @@
       --max-w: 1080px;
       --radius: 10px;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text);
       background: var(--bg);
       line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
+
     a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
 
     header {
-      position: sticky; top: 0;
-      background: rgba(255,255,255,0.96);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      z-index: 100;
     }
-    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
-    .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; }
-    .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
-    .nav-links a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
-    .nav-links a.active, .nav-links a:hover { color: var(--accent); text-decoration: none; }
-    .btn {
-      display: inline-block; padding: 10px 18px; border-radius: 6px;
-      font-weight: 600; font-size: 0.95rem; text-decoration: none !important;
-    }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-primary:hover { background: var(--accent-hover); }
 
-    .page-hero { padding: 64px 0 40px; border-bottom: 1px solid var(--border); }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .brand:hover { color: var(--accent); text-decoration: none; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); text-decoration: none !important; }
+
+    .page-hero {
+      padding: 64px 0 40px;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
     .eyebrow {
-      display: inline-block; font-size: 0.85rem; font-weight: 600;
-      text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 10px;
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
     }
-    .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.2; margin-bottom: 14px; }
-    .page-hero p { font-size: 1.08rem; color: var(--muted); max-width: 680px; }
 
-    section { padding: 56px 0; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .page-hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+
+    .page-hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 680px;
+    }
+
+    .section { padding: 52px 0; }
+    .section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .section h2 {
+      font-size: 1.5rem;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
     .card {
-      background: #fff; border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 26px;
-      display: flex; flex-direction: column;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
     }
-    .case-meta {
-      font-size: 0.82rem; font-weight: 600; text-transform: uppercase;
-      letter-spacing: 0.04em; color: var(--accent); margin-bottom: 8px;
+
+    .card-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
-    .card h2 { font-size: 1.25rem; margin-bottom: 10px; }
-    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
-    .case-result {
-      margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border);
-      font-size: 0.92rem; font-weight: 600; color: var(--text);
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    .card-link {
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-top: 6px;
+      display: inline-block;
+    }
+
+    .archive-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .archive-list li {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .archive-list a {
+      font-weight: 600;
+      font-size: 0.98rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .archive-list span {
+      font-size: 0.85rem;
+      color: var(--muted);
     }
 
     footer {
-      border-top: 1px solid var(--border); padding: 40px 0 24px;
-      font-size: 0.9rem; color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
     }
-    .footer-bottom {
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
     }
+
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--muted); }
+    .footer-links a:hover { color: var(--text); }
+
     @media (max-width: 640px) {
       .nav-links .hide-mobile { display: none; }
+      .page-hero { padding: 44px 0 30px; }
     }
   </style>
 </head>
 <body>
-
   <header>
     <div class="container nav">
       <a href="/" class="brand">Anukul</a>
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li class="hide-mobile"><a href="/about/">About</a></li>
-          <li class="hide-mobile"><a href="/projects/" class="active">Projects</a></li>
-          <li class="hide-mobile"><a href="/blog/">Blog</a></li>
-          <li><a href="/#contact" class="btn btn-primary" style="padding: 8px 16px; color: #fff;">Contact</a></li>
-        </ul>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/about/" class="hide-mobile">About</a>
+        <a href="/projects/" class="active">Projects</a>
+        <a href="/blog/" class="hide-mobile">Blog</a>
+        <a href="/#contact" class="btn-primary">Contact</a>
       </nav>
     </div>
   </header>
@@ -125,55 +266,119 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Portfolio</span>
-        <h1>Projects &amp; Case Studies</h1>
-        <p>Selected work broken down by the starting problem, the technical execution, and the measurable result.</p>
+        <span class="eyebrow">Portfolio &amp; Open Source</span>
+        <h1>Personal Projects &amp; Experiments</h1>
+        <p>Selected software engineering builds, browser extensions, Android tools, and Python AI archives from my personal GitHub (<a href="https://github.com/Soy-tama" target="_blank" rel="noopener noreferrer">github.com/Soy-tama</a>).</p>
       </div>
     </section>
 
-    <section>
-      <div class="container grid-2">
-        <article class="card">
-          <span class="case-meta">Technical SEO &bull; Web Performance</span>
-          <h2>[Project Name 1]</h2>
-          <p><strong>Situation:</strong> Slow load times and unindexed pages prevented organic discovery.</p>
-          <p><strong>What I did:</strong> Rebuilt page metadata, added XML sitemap and schema markup, and optimized CSS/assets.</p>
-          <div class="case-result">Outcome: +[XX]% organic impressions &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">View Source →</a></div>
-        </article>
+    <section class="section">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <p class="section-intro">Practical tools built to solve real problems across search, browser extensions, mobile platforms, and custom Android ROMs.</p>
 
-        <article class="card">
-          <span class="case-meta">Web Development &bull; Responsive UI</span>
-          <h2>[Project Name 2]</h2>
-          <p><strong>Situation:</strong> Needed a clean, mobile-first site with clear conversion paths.</p>
-          <p><strong>What I did:</strong> Built with semantic HTML/CSS, structured headings, and fast static hosting.</p>
-          <div class="case-result">Outcome: [XX]+ PageSpeed score &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">View Source →</a></div>
-        </article>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="card-meta">HTML · CSS · Technical &amp; Semantic SEO</div>
+              <h3>panukulrmt.github.io</h3>
+              <p>This personal portfolio and semantic SEO blog built with clean static HTML and CSS, featuring Schema.org JSON-LD structured data, XML sitemap management, and articles written for search and human readers.</p>
+            </div>
+            <div>
+              <a href="https://panukulrmt.github.io/" class="card-link">Visit site &rarr;</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://github.com/panukulrmt/panukulrmt.github.io" target="_blank" rel="noopener noreferrer" class="card-link">Source on GitHub &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <div>
+              <div class="card-meta">HTML · Apache 2.0</div>
+              <h3>searchr</h3>
+              <p>A lightweight personal search engine aggregator built with clean HTML for querying across multiple search sources from one simple interface.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/searchr" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+          </article>
 
-        <article class="card">
-          <span class="case-meta">On-Page SEO &bull; Content Architecture</span>
-          <h2>[Project Name 3]</h2>
-          <p><strong>Situation:</strong> Single-page site lacked topical depth to rank for multiple service keywords.</p>
-          <p><strong>What I did:</strong> Created dedicated subpages, internal links, and FAQ schema matching user intent.</p>
-          <div class="case-result">Outcome: Indexed across [X]+ target queries</div>
-        </article>
+          <article class="card">
+            <div>
+              <div class="card-meta">JavaScript · Chromium Extension</div>
+              <h3>DeepFakeDetector</h3>
+              <p>A custom Chromium browser extension built to detect deepfake images and videos directly inside the browser.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/DeepFakeDetector" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+          </article>
 
-        <article class="card">
-          <span class="case-meta">Open Source &bull; GitHub</span>
-          <h2>[Project Name 4]</h2>
-          <p><strong>Situation:</strong> Reusable starter template or tool built for personal and community use.</p>
-          <p><strong>What I did:</strong> Documented setup steps and published cleanly on GitHub.</p>
-          <div class="case-result">Outcome: Live on GitHub &bull; <a href="https://github.com/panukulrmt" target="_blank" rel="noopener">Explore Repo →</a></div>
-        </article>
+          <article class="card">
+            <div>
+              <div class="card-meta">Android · Utility Fix</div>
+              <h3>IRFixOnePlus</h3>
+              <p>A practical fix enabling the OnePlus IR Remote app to work properly for users running custom Android ROMs.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/IRFixOnePlus" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-meta">Kotlin · Jetpack Compose</div>
+              <h3>UrbanFinder</h3>
+              <p>A Jetpack Compose Android application focused on simplifying housing solutions. Personal fork based on <a href="https://github.com/xArE0/UrbanFinder" target="_blank" rel="noopener noreferrer">xArE0/UrbanFinder</a>.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/UrbanFinder" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-meta">CSS · Web</div>
+              <h3>PRMS_V2</h3>
+              <p>Personal version and customization of <a href="https://github.com/xArE0/PRMS_V2" target="_blank" rel="noopener noreferrer">xArE0/PRMS_V2</a>.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/PRMS_V2" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Python AI &amp; Machine Learning Archive</h2>
+        <p class="section-intro">Archived Python implementations covering classic clustering, classification, neural networks, heuristic search, and intelligent agents.</p>
+
+        <ul class="archive-list">
+          <li>
+            <a href="https://github.com/Soy-tama/310_K-means_Clustering" target="_blank" rel="noopener noreferrer">310_K-means_Clustering</a>
+            <span>Python · MIT License · Archived</span>
+          </li>
+          <li>
+            <a href="https://github.com/Soy-tama/KNN310" target="_blank" rel="noopener noreferrer">KNN310</a>
+            <span>Python · MIT License · Archived</span>
+          </li>
+          <li>
+            <a href="https://github.com/Soy-tama/ANN310" target="_blank" rel="noopener noreferrer">ANN310</a>
+            <span>Python · MIT License · Archived</span>
+          </li>
+          <li>
+            <a href="https://github.com/Soy-tama/HeursticsSearch" target="_blank" rel="noopener noreferrer">HeursticsSearch</a>
+            <span>Python · MIT License · Archived</span>
+          </li>
+          <li>
+            <a href="https://github.com/Soy-tama/VacuumAgent310" target="_blank" rel="noopener noreferrer">VacuumAgent310</a>
+            <span>Python · Apache 2.0 · Archived</span>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-bottom">
-      <span>&copy; 2026 Anukul. All rights reserved.</span>
-      <span><a href="/">Home</a> &bull; <a href="/about/">About</a> &bull; <a href="/blog/">Blog</a> &bull; <a href="/sitemap.xml">Sitemap</a></span>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Anukul. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>
