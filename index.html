@@ -4,72 +4,72 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="sGRpWIyY50__R3z1b1Ha_oORR8S1m68iyp6l7VXtF2U" />
-  <!-- Primary SEO Meta Tags -->
-  <title>Anukul | SEO Intern in Nepal</title>
-  <meta name="description" content="Hands-on SEO helping businesses with ranking, getting customers, and measurable growth. View case studies and get in touch." />
+  <title>Anukul | SEO Intern &amp; Software Engineer in Nepal</title>
+  <meta name="description" content="Anukul is an SEO intern and software engineer in Kathmandu, Nepal focused on technical SEO audits, fast static websites, semantic content, and practical web tools." />
   <link rel="canonical" href="https://panukulrmt.github.io/" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://panukulrmt.github.io/" />
-  <meta property="og:title" content="Anukul | SEO Intern &amp; Nepal" />
-  <meta property="og:description" content="Hands-on SEO helping businesses with ranking and getting customers." />
-  <meta property="og:image" content="https://panukulrmt.github.io/assets/preview.png" />
+  <meta property="og:title" content="Anukul | SEO Intern &amp; Software Engineer in Nepal" />
+  <meta property="og:description" content="Technical SEO audits, lightweight static web builds, semantic SEO writing, and open-source tools by Anukul in Kathmandu, Nepal." />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Anukul | SEO Intern &amp; Nepal" />
-  <meta name="twitter:description" content="Hands-on SEO helping businesses with ranking and getting customers." />
-  <meta name="twitter:image" content="https://panukulrmt.github.io/assets/preview.png" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Anukul | SEO Intern &amp; Software Engineer in Nepal" />
+  <meta name="twitter:description" content="Technical SEO audits, lightweight static web builds, semantic SEO writing, and open-source tools by Anukul in Kathmandu, Nepal." />
 
-  <!-- Structured Data (Person + FAQPage Schema) -->
+  <!-- Structured Data: Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "Person",
+    "name": "Anukul",
+    "jobTitle": "SEO Intern",
+    "email": "mailto:panukulrmt@gmail.com",
+    "url": "https://panukulrmt.github.io/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kathmandu",
+      "addressCountry": "NP"
+    },
+    "sameAs": [
+      "https://github.com/panukulrmt",
+      "https://github.com/Soy-tama"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
       {
-        "@type": "Person",
-        "name": "Anukul",
-        "url": "https://panukulrmt.github.io/",
-        "jobTitle": "SEO Intern",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Kathmandu",
-          "addressCountry": "NP"
-        },
-        "sameAs": [
-          "https://github.com/panukulrmt"
-        ]
+        "@type": "Question",
+        "name": "What kind of SEO work do you focus on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I focus on technical SEO fundamentals (crawlability, canonicals, XML sitemaps, Schema.org structured data, and Google Search Console hygiene), fast static HTML/CSS sites, and semantic content built around query intent and factual accuracy."
+        }
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How long does it take to see results?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most foundational improvements show measurable impact within 4 to 8 weeks, while competitive organic growth compounds over 3 to 6 months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What types of businesses or projects do you work with?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "I work with startups, local businesses, and growing teams that need fast, search-friendly websites and practical execution."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do we get started?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Send a quick message via email with your website URL and goals. We will schedule a short call to map out priorities."
-            }
-          }
-        ]
+        "@type": "Question",
+        "name": "Why build websites with plain static HTML and CSS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Static HTML and CSS load quickly with minimal overhead, keep markup clean for search engine crawlers, and eliminate unnecessary JavaScript bloat—making them easy to maintain and audit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I see your source code and experiments?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This website is hosted on github.com/panukulrmt, and my personal software engineering projects, browser extensions, Android tools, and Python AI archives live on github.com/Soy-tama."
+        }
       }
     ]
   }
@@ -88,15 +88,7 @@
       --radius: 10px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -106,242 +98,204 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
 
-    a:hover {
-      text-decoration: underline;
-    }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
 
-    .container {
-      width: 100%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Header & Nav */
+    /* Header */
     header {
       position: sticky;
       top: 0;
-      background: rgba(255, 255, 255, 0.96);
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      z-index: 100;
     }
 
     .nav {
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       height: 68px;
     }
 
     .brand {
+      font-size: 1.125rem;
       font-weight: 700;
-      font-size: 1.1rem;
       color: var(--text);
-      text-decoration: none;
+      letter-spacing: -0.02em;
     }
+
+    .brand:hover { color: var(--accent); text-decoration: none; }
 
     .nav-links {
       display: flex;
-      gap: 24px;
-      list-style: none;
       align-items: center;
-    }
-
-    .nav-links a {
-      color: var(--muted);
+      gap: 24px;
       font-size: 0.95rem;
       font-weight: 500;
     }
 
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: background 0.15s ease;
-      text-decoration: none !important;
-    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
 
     .btn-primary {
+      display: inline-block;
       background: var(--accent);
-      color: #fff;
+      color: #ffffff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.15s ease;
     }
 
-    .btn-primary:hover {
-      background: var(--accent-hover);
-    }
+    .btn-primary:hover { background: var(--accent-hover); text-decoration: none !important; }
 
     .btn-secondary {
-      background: var(--bg-alt);
+      display: inline-block;
+      background: var(--bg);
       color: var(--text);
       border: 1px solid var(--border);
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease;
     }
 
-    .btn-secondary:hover {
-      background: #ebedf0;
-    }
+    .btn-secondary:hover { border-color: var(--accent); text-decoration: none; }
 
     /* Hero */
     .hero {
-      padding: 76px 0 60px;
-      background: var(--bg);
+      padding: 76px 0 64px;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
     }
 
     .eyebrow {
       display: inline-block;
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
       color: var(--accent);
       margin-bottom: 12px;
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      font-size: clamp(2rem, 4.2vw, 3rem);
       line-height: 1.15;
-      max-width: 780px;
-      margin-bottom: 18px;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+      max-width: 760px;
+      margin-bottom: 16px;
     }
 
     .hero p {
-      font-size: 1.12rem;
+      font-size: 1.08rem;
       color: var(--muted);
-      max-width: 640px;
-      margin-bottom: 28px;
+      max-width: 660px;
+      margin-bottom: 26px;
     }
 
-    .cta-row {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
     }
 
-    /* Metrics Strip */
-    .metrics {
+    /* Sections */
+    .section { padding: 60px 0; }
+    .section-alt {
+      background: var(--bg-alt);
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
-      background: var(--bg-alt);
-      padding: 32px 0;
     }
 
-    .metrics-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 24px;
-      text-align: center;
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
     }
 
-    .metric-val {
-      font-size: 1.9rem;
-      font-weight: 700;
-      color: var(--accent);
-      line-height: 1.2;
+    .section h2 {
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
     }
 
-    .metric-label {
-      font-size: 0.9rem;
+    .section-intro {
       color: var(--muted);
-      margin-top: 4px;
-    }
-
-    /* Shared Section Styles */
-    section {
-      padding: 68px 0;
-    }
-
-    section.alt {
-      background: var(--bg-alt);
-    }
-
-    .section-header {
       max-width: 680px;
-      margin-bottom: 36px;
+      margin-bottom: 28px;
     }
 
-    .section-header h2 {
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      line-height: 1.25;
-      margin-bottom: 10px;
-    }
-
-    .section-header p {
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    /* Cards Grid */
-    .grid-3 {
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 22px;
     }
 
-    .grid-2 {
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    .card-link {
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-top: 4px;
+      display: inline-block;
+    }
+
+    /* Post list */
+    .post-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 22px;
     }
 
-    .card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-    }
-
-    .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .case-meta {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 8px;
-      display: block;
-    }
-
-    .case-result {
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
     /* Process */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
     .step-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
       font-size: 0.85rem;
-      margin-bottom: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
 
     /* FAQ */
@@ -349,11 +303,11 @@
       max-width: 780px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
     }
 
     details {
-      background: #fff;
+      background: var(--bg);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 16px 20px;
@@ -362,320 +316,257 @@
     summary {
       font-weight: 600;
       cursor: pointer;
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    summary::after {
-      content: "+";
-      font-size: 1.2rem;
-      color: var(--accent);
-    }
-
-    details[open] summary::after {
-      content: "−";
+      color: var(--text);
     }
 
     details p {
       margin-top: 10px;
+      font-size: 0.96rem;
       color: var(--muted);
-      font-size: 0.95rem;
     }
 
-    /* CTA Banner */
-    .cta-banner {
-      background: var(--accent);
-      color: #fff;
-      padding: 56px 20px;
-      text-align: center;
+    /* Contact */
+    .contact-box {
+      max-width: 680px;
     }
 
-    .cta-banner h2 {
-      font-size: clamp(1.5rem, 3vw, 2.1rem);
-      margin-bottom: 12px;
-    }
-
-    .cta-banner p {
-      max-width: 560px;
-      margin: 0 auto 24px;
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .cta-banner .btn-light {
-      background: #fff;
-      color: var(--accent);
-    }
-
-    .cta-banner .btn-light:hover {
-      background: #f3f4f6;
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 18px;
     }
 
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 44px 0 28px;
-      background: var(--bg);
-      font-size: 0.92rem;
+      padding: 32px 0;
       color: var(--muted);
+      font-size: 0.9rem;
     }
 
-    .footer-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 28px;
-      margin-bottom: 28px;
-    }
-
-    .footer-grid h4 {
-      color: var(--text);
-      margin-bottom: 10px;
-      font-size: 0.95rem;
-    }
-
-    .footer-grid ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid var(--border);
-      padding-top: 18px;
+    .footer-inner {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 12px;
-      font-size: 0.85rem;
+      align-items: center;
+      gap: 16px;
     }
 
-    /* Mobile tweaks */
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--muted); }
+    .footer-links a:hover { color: var(--text); }
+
     @media (max-width: 640px) {
-      .nav-links {
-        gap: 14px;
-      }
-      .nav-links .hide-mobile {
-        display: none;
-      }
-      .hero {
-        padding: 52px 0 40px;
-      }
+      .nav-links { gap: 14px; font-size: 0.9rem; }
+      .nav-links .hide-mobile { display: none; }
+      .hero { padding: 52px 0 44px; }
+      .section { padding: 44px 0; }
     }
   </style>
 </head>
 <body>
-
-  <!-- Header -->
   <header>
     <div class="container nav">
       <a href="/" class="brand">Anukul</a>
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li class="hide-mobile"><a href="#case-studies">Case Studies</a></li>
-          <li class="hide-mobile"><a href="#services">Services</a></li>
-          <li class="hide-mobile"><a href="#process">Process</a></li>
-          <li class="hide-mobile"><a href="#faq">FAQ</a></li>
-          <li><a href="#contact" class="btn btn-primary" style="padding: 8px 16px; color: #fff;">Contact</a></li>
-        </ul>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#contact" class="btn-primary">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">SEO &bull; Nepal</span>
-        <h1>Proven Software Engineer &amp; SEO Intern in Nepal</h1>
-        <p>I help growing businesses turn slow, invisible websites into fast, search-ready assets that bring in consistent organic traffic and qualified leads.</p>
-        <div class="cta-row">
-          <a href="#contact" class="btn btn-primary">Book a Free Intro Call</a>
-          <a href="#case-studies" class="btn btn-secondary">View Case Studies</a>
+        <span class="eyebrow">Kathmandu, Nepal · Engineering &amp; Search</span>
+        <h1>SEO Intern &amp; Software Engineer in Nepal</h1>
+        <p>I build lightweight static websites, browser extensions, and Android utilities—and write practical guides on technical SEO, query processing, and factual accuracy.</p>
+        <div class="hero-actions">
+          <a href="/projects/" class="btn-primary">View Projects</a>
+          <a href="/blog/" class="btn-secondary">Read the Blog</a>
         </div>
       </div>
     </section>
 
-    <!-- Metrics Strip -->
-    <div class="metrics">
-      <div class="container metrics-grid">
-        <div>
-          <div class="metric-val">[X]+ Years</div>
-          <div class="metric-label">Hands-on Experience</div>
-        </div>
-        <div>
-          <div class="metric-val">[XX]+</div>
-          <div class="metric-label">Projects Completed</div>
-        </div>
-        <div>
-          <div class="metric-val">[XX]%</div>
-          <div class="metric-label">Avg. Performance / Traffic Lift</div>
-        </div>
-        <div>
-          <div class="metric-val">100%</div>
-          <div class="metric-label">Direct Communication</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Case Studies -->
-    <section id="case-studies">
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
       <div class="container">
-        <div class="section-header">
-          <h2>Case Studies &amp; Results</h2>
-          <p>Real projects showing the problem, what was executed, and the measurable outcome.</p>
+        <div class="section-head">
+          <h2>Featured Projects</h2>
+          <a href="/projects/" class="card-link">All projects &rarr;</a>
         </div>
-
-        <div class="grid-3">
+        <div class="grid">
           <article class="card">
-            <span class="case-meta">Client / Project Type</span>
-            <h3>[Project Name 1]</h3>
-            <p>Briefly describe the starting challenge (e.g., slow page loads, unindexed pages, or outdated architecture) and the exact fixes you implemented.</p>
-            <div class="case-result">Result: +[XX]% organic traffic in [X] months</div>
+            <div>
+              <div class="card-meta">HTML · Apache 2.0</div>
+              <h3>searchr</h3>
+              <p>A lightweight personal search engine aggregator built with clean HTML for querying multiple search sources from one simple interface.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/searchr" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
           </article>
 
           <article class="card">
-            <span class="case-meta">Client / Project Type</span>
-            <h3>[Project Name 2]</h3>
-            <p>Explain the technical or content strategy applied, including platforms or tools used (e.g., HTML/CSS, WordPress, Shopify, React).</p>
-            <div class="case-result">Result: [XX] PageSpeed score &amp; [X]x more leads</div>
+            <div>
+              <div class="card-meta">JavaScript · Chromium Extension</div>
+              <h3>DeepFakeDetector</h3>
+              <p>A custom Chromium browser extension built to detect deepfake images and videos directly inside the browser.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/DeepFakeDetector" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
           </article>
 
           <article class="card">
-            <span class="case-meta">Client / Project Type</span>
-            <h3>[Project Name 3]</h3>
-            <p>Highlight the measurable business value delivered so visitors and search engines see concrete proof of expertise.</p>
-            <div class="case-result">Result: Ranked Top 3 for [X] target keywords</div>
+            <div>
+              <div class="card-meta">Kotlin · Jetpack Compose</div>
+              <h3>UrbanFinder</h3>
+              <p>A Jetpack Compose Android application aimed at simplifying housing solutions. Personal fork of <a href="https://github.com/xArE0/UrbanFinder" target="_blank" rel="noopener noreferrer">xArE0/UrbanFinder</a>.</p>
+            </div>
+            <a href="https://github.com/Soy-tama/UrbanFinder" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Services -->
-    <section id="services" class="alt">
+    <!-- Services & Focus Areas -->
+    <section class="section section-alt" id="services">
       <div class="container">
-        <div class="section-header">
-          <h2>Services &amp; Specialties</h2>
-          <p>Focused execution designed for speed, search visibility, and long-term maintainability.</p>
-        </div>
+        <h2>What I Do</h2>
+        <p class="section-intro">Combining hands-on software engineering with technical SEO fundamentals and clear, verifiable writing.</p>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="card-meta">Technical SEO</div>
+              <h3>On-Page SEO Audits</h3>
+              <p>Checking title tags, meta descriptions, heading hierarchy, canonical URLs, XML sitemaps, Schema.org JSON-LD, and Google Search Console indexing.</p>
+            </div>
+          </article>
 
-        <div class="grid-3">
-          <div class="card">
-            <h3>[Core Service 1: e.g., Technical SEO]</h3>
-            <p>Full site audits, crawlability fixes, XML sitemaps, schema markup, and Core Web Vitals optimization.</p>
-          </div>
-          <div class="card">
-            <h3>[Core Service 2: e.g., Web Development]</h3>
-            <p>Clean, responsive, mobile-first websites SEO Interned to load fast and convert visitors.</p>
-          </div>
-          <div class="card">
-            <h3>[Core Service 3: e.g., Content &amp; On-Page]</h3>
-            <p>Keyword-aligned page structures, internal linking, metadata, and FAQ strategies built around real search intent.</p>
-          </div>
+          <article class="card">
+            <div>
+              <div class="card-meta">Web Development</div>
+              <h3>Static Website Builds</h3>
+              <p>Building fast, responsive static HTML and CSS sites without heavy framework bloat—clean markup that loads quickly and stays easy to crawl.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-meta">Content &amp; On-Page</div>
+              <h3>Semantic Content Writing</h3>
+              <p>Drafting structured, people-first articles grounded in query parsing, entity clarity, factual precision, and Knowledge-Based Trust (KBT) principles.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Process -->
-    <section id="process">
+    <!-- Latest Articles -->
+    <section class="section" id="writing">
       <div class="container">
-        <div class="section-header">
-          <h2>How I Work</h2>
-          <p>A clear, predictable workflow from initial audit to launch and ongoing growth.</p>
+        <div class="section-head">
+          <h2>Latest Articles</h2>
+          <a href="/blog/" class="card-link">All articles &rarr;</a>
         </div>
+        <div class="post-list">
+          <article class="card">
+            <div>
+              <div class="card-meta">December 2026 · Semantic SEO</div>
+              <h3><a href="/blog/knowledge-based-trust-in-seo.html">What is Knowledge based Trust in SEO?</a></h3>
+              <p>Learn what Knowledge-Based Trust (KBT) is in SEO, how it differs from PageRank, how Google extracts and verifies fact triples, and how to optimize for factual accuracy and AI citations.</p>
+            </div>
+            <a href="/blog/knowledge-based-trust-in-seo.html" class="card-link">Read article &rarr;</a>
+          </article>
 
-        <div class="grid-2">
+          <article class="card">
+            <div>
+              <div class="card-meta">December 2026 · Semantic SEO</div>
+              <h3><a href="/blog/helpful-content-query-processing.html">Why Helpful Content Wins in Modern Query Processing</a></h3>
+              <p>Learn how Google evaluates helpful, people-first content alongside multi-stage query parsing and processing—plus a 4-step publishing checklist.</p>
+            </div>
+            <a href="/blog/helpful-content-query-processing.html" class="card-link">Read article &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2>How I Work</h2>
+        <p class="section-intro">A straightforward process built around verifiable checks instead of guesswork.</p>
+        <div class="steps">
           <div class="card">
-            <span class="step-num">1</span>
-            <h3>Audit &amp; Discovery</h3>
-            <p>Review your current site, technical bottlenecks, competitors, and primary goals to set a clear baseline.</p>
+            <div class="step-num">01 · Audit</div>
+            <h3>Inspect &amp; Map</h3>
+            <p>Review existing HTML, headings, links, sitemaps, and Search Console status to spot real bottlenecks first.</p>
           </div>
           <div class="card">
-            <span class="step-num">2</span>
-            <h3>Strategy &amp; Roadmap</h3>
-            <p>Prioritize the highest-impact fixes first—architecture, metadata, content structure, and quick wins.</p>
+            <div class="step-num">02 · Structure</div>
+            <h3>Clean &amp; Organize</h3>
+            <p>Fix metadata, canonical tags, internal links, and page structure so both readers and crawlers navigate easily.</p>
           </div>
           <div class="card">
-            <span class="step-num">3</span>
-            <h3>Build &amp; Optimize</h3>
-            <p>Implement clean code, on-page SEO, structured data, and responsive layouts with zero bloat.</p>
+            <div class="step-num">03 · Publish</div>
+            <h3>Write With Precision</h3>
+            <p>Create concise, accurate content backed by primary sources and aligned with real search intent.</p>
           </div>
           <div class="card">
-            <span class="step-num">4</span>
-            <h3>Measure &amp; Iterate</h3>
-            <p>Track indexing, rankings, and conversions in Google Search Console and refine based on real data.</p>
+            <div class="step-num">04 · Measure</div>
+            <h3>Verify &amp; Iterate</h3>
+            <p>Track crawling, indexing, and clicks in Search Console and refine pages based on what actually improves.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="alt">
+    <section class="section">
       <div class="container">
-        <div class="section-header">
-          <h2>Frequently Asked Questions</h2>
-          <p>Clear answers to common questions about timelines, scope, and getting started.</p>
-        </div>
-
-        <div class="faq-list">
-          <details>
-            <summary>How long does it take to see results?</summary>
-            <p>Most foundational improvements show measurable impact within 4 to 8 weeks, while competitive organic growth compounds over 3 to 6 months.</p>
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top: 20px;">
+          <details open>
+            <summary>What kind of SEO work do you focus on?</summary>
+            <p>I focus on technical SEO fundamentals (crawlability, canonicals, XML sitemaps, Schema.org structured data, and Google Search Console hygiene), fast static HTML/CSS sites, and semantic content built around query intent and factual accuracy.</p>
           </details>
           <details>
-            <summary>What types of businesses or projects do you work with?</summary>
-            <p>I work with startups, local businesses, and growing teams that need fast, search-friendly websites and practical execution.</p>
+            <summary>Why build websites with plain static HTML and CSS?</summary>
+            <p>Static HTML and CSS load quickly with minimal overhead, keep markup clean for search engine crawlers, and eliminate unnecessary JavaScript bloat—making them easy to maintain and audit.</p>
           </details>
           <details>
-            <summary>How do we get started?</summary>
-            <p>Send a quick message via email with your website URL and goals. We will schedule a short call to map out priorities.</p>
+            <summary>Where can I see your source code and experiments?</summary>
+            <p>This website is hosted on <a href="https://github.com/panukulrmt" target="_blank" rel="noopener noreferrer">github.com/panukulrmt</a>, and my personal software engineering projects, browser extensions, Android tools, and Python AI archives live on <a href="https://github.com/Soy-tama" target="_blank" rel="noopener noreferrer">github.com/Soy-tama</a>.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- CTA Banner -->
-    <section id="contact" class="cta-banner">
-      <div class="container">
-        <h2>Ready to improve your website?</h2>
-        <p>Reach out with your site URL and goals. I will reply with straightforward feedback and next steps.</p>
-        <a href="mailto:panukulrmt@gmail.com" class="btn btn-light">Email Me Directly</a>
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-box">
+        <h2>Get in Touch</h2>
+        <p style="color: var(--muted); margin-top: 8px;">Want to talk about technical SEO, static web builds, or any of the projects listed here? Reach out directly by email or GitHub.</p>
+        <div class="contact-links">
+          <a href="mailto:panukulrmt@gmail.com" class="btn-primary">panukulrmt@gmail.com</a>
+          <a href="https://github.com/panukulrmt" target="_blank" rel="noopener noreferrer" class="btn-secondary">github.com/panukulrmt</a>
+          <a href="https://github.com/Soy-tama" target="_blank" rel="noopener noreferrer" class="btn-secondary">github.com/Soy-tama</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>Anukul</h4>
-          <p>SEO based in Kathmandu, Nepal. Building fast, search-ready web experiences.</p>
-        </div>
-        <div>
-          <h4>Pages</h4>
-          <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/projects/">Projects</a></li>
-            <li><a href="/blog/">Blog</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="https://github.com/panukulrmt" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="mailto:panukulrmt@gmail.com">panukulrmt@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 Anukul. All rights reserved.</span>
-        <span><a href="/sitemap.xml">Sitemap</a> &bull; <a href="/robots.txt">Robots</a></span>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Anukul. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/blog/">Blog</a>
+        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>
